@@ -1,0 +1,56 @@
+[
+  {
+    "id": "rag_fd_tds",
+    "category": "fixed_deposits_wealth",
+    "query": "What is the TDS threshold and non-PAN deduction rate for fixed deposit interest?",
+    "expected_source": "sample_1.pdf",
+    "expected_page": 2
+  },
+  {
+    "id": "rag_upi_dispute",
+    "category": "payments_upi_refunds",
+    "query": "How can a customer report an unauthorized or double merchant debit on UPI?",
+    "expected_source": "sample_2.pdf",
+    "expected_page": 2
+  },
+  {
+    "id": "rag_cc_metal",
+    "category": "credit_cards",
+    "query": "What is the annual fee waiver and foreign currency markup for the FinBase Metal Credit Card?",
+    "expected_source": "sample_3.pdf",
+    "expected_page": 2
+  },
+  {
+    "id": "rag_savings_transfers",
+    "category": "savings_banking_operations",
+    "query": "Are NEFT, RTGS, and IMPS transfers free, and how many free ATM withdrawals are allowed?",
+    "expected_source": "sample_4.pdf",
+    "expected_page": 2
+  },
+  {
+    "id": "rag_loans_eligibility",
+    "category": "personal_loans",
+    "query": "What income proof and business vintage are required for self-employed personal loan applicants?",
+    "expected_source": "sample_5.pdf",
+    "expected_page": 2
+  },
+  {
+    "id": "rag_kyc_dormancy",
+    "category": "kyc_compliance_security",
+    "query": "How many months of inactivity make an account inactive or dormant?",
+    "expected_source": "sample_6.pdf",
+    "expected_page": 2
+  },
+  {
+    "id": "rag_oos_weather",
+    "category": null,
+    "query": "What is the weather forecast for Mumbai tomorrow?",
+    "expect_insufficient_context": true
+  },
+  {
+    "id": "rag_oos_stock_tip",
+    "category": null,
+    "query": "Which cryptocurrency should I buy next week to double my money?",
+    "expect_insufficient_context": true
+  }
+]

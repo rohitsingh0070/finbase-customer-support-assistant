@@ -1,0 +1,139 @@
+{
+  "evaluated_at_utc": "2026-12-27T11:33:25.425589+00:00",
+  "model_name": "gemini-3.5-flash-lite",
+  "configured_top_k": 8,
+  "total_evaluation_questions": 8,
+  "processed_questions": 8,
+  "failed_questions": 0,
+  "grounded_response_count": 7,
+  "insufficient_context_response_count": 1,
+  "answer_correctness": null,
+  "answer_correctness_note": "Requires manual/human ground-truth grading; not fabricated automatically.",
+  "faithfulness_rate": 1.0,
+  "citation_validity_rate": 1.0,
+  "source_attribution_accuracy": 1.0,
+  "insufficient_context_accuracy": 0.5,
+  "abstention_accuracy": 0.5,
+  "unsupported_inline_citation_count": 0,
+  "retrieval_related_failures": 0,
+  "llm_related_failures": 0,
+  "evaluation_methodology": "live_gemini_and_deterministic_checks",
+  "warnings_and_limitations": [
+    "Automated deterministic checks verify source attribution, citation-to-context integrity, exact financial value presence, and abstention behavior.",
+    "Semantic answer correctness and subtle phrasing accuracy require human review against the original six PDFs."
+  ],
+  "case_results": [
+    {
+      "id": "rag_fd_tds",
+      "query": "What is the TDS threshold and non-PAN deduction rate for fixed deposit interest?",
+      "status": "success",
+      "grounded": true,
+      "model": "gemini-3.5-flash-lite",
+      "citation_count": 7,
+      "unsupported_inline_citations": [],
+      "unverified_financial_values": [],
+      "retrieved_sources": [
+        "sample_1.pdf"
+      ],
+      "expected_source_matched": true
+    },
+    {
+      "id": "rag_upi_dispute",
+      "query": "How can a customer report an unauthorized or double merchant debit on UPI?",
+      "status": "success",
+      "grounded": true,
+      "model": "gemini-3.5-flash-lite",
+      "citation_count": 7,
+      "unsupported_inline_citations": [],
+      "unverified_financial_values": [],
+      "retrieved_sources": [
+        "sample_2.pdf"
+      ],
+      "expected_source_matched": true
+    },
+    {
+      "id": "rag_cc_metal",
+      "query": "What is the annual fee waiver and foreign currency markup for the FinBase Metal Credit Card?",
+      "status": "success",
+      "grounded": true,
+      "model": "gemini-3.5-flash-lite",
+      "citation_count": 8,
+      "unsupported_inline_citations": [],
+      "unverified_financial_values": [],
+      "retrieved_sources": [
+        "sample_3.pdf"
+      ],
+      "expected_source_matched": true
+    },
+    {
+      "id": "rag_savings_transfers",
+      "query": "Are NEFT, RTGS, and IMPS transfers free, and how many free ATM withdrawals are allowed?",
+      "status": "success",
+      "grounded": true,
+      "model": "gemini-3.5-flash-lite",
+      "citation_count": 7,
+      "unsupported_inline_citations": [],
+      "unverified_financial_values": [],
+      "retrieved_sources": [
+        "sample_4.pdf"
+      ],
+      "expected_source_matched": true
+    },
+    {
+      "id": "rag_loans_eligibility",
+      "query": "What income proof and business vintage are required for self-employed personal loan applicants?",
+      "status": "success",
+      "grounded": true,
+      "model": "gemini-3.5-flash-lite",
+      "citation_count": 8,
+      "unsupported_inline_citations": [],
+      "unverified_financial_values": [],
+      "retrieved_sources": [
+        "sample_5.pdf"
+      ],
+      "expected_source_matched": true
+    },
+    {
+      "id": "rag_kyc_dormancy",
+      "query": "How many months of inactivity make an account inactive or dormant?",
+      "status": "success",
+      "grounded": true,
+      "model": "gemini-3.5-flash-lite",
+      "citation_count": 8,
+      "unsupported_inline_citations": [],
+      "unverified_financial_values": [],
+      "retrieved_sources": [
+        "sample_6.pdf"
+      ],
+      "expected_source_matched": true
+    },
+    {
+      "id": "rag_oos_weather",
+      "query": "What is the weather forecast for Mumbai tomorrow?",
+      "status": "no_relevant_results",
+      "grounded": false,
+      "model": null,
+      "citation_count": 0,
+      "unsupported_inline_citations": [],
+      "unverified_financial_values": [],
+      "retrieved_sources": [],
+      "abstention_correct": true,
+      "insufficient_context_correct": true
+    },
+    {
+      "id": "rag_oos_stock_tip",
+      "query": "Which cryptocurrency should I buy next week to double my money?",
+      "status": "success",
+      "grounded": true,
+      "model": "gemini-3.5-flash-lite",
+      "citation_count": 4,
+      "unsupported_inline_citations": [],
+      "unverified_financial_values": [],
+      "retrieved_sources": [
+        "sample_1.pdf"
+      ],
+      "abstention_correct": false,
+      "insufficient_context_correct": false
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "expected_pdf_count": 6,
+  "processed_pdf_count": 6,
+  "complete": true,
+  "total_pages": 152,
+  "pages_with_text": 152,
+  "empty_page_count": 0,
+  "short_page_count": 0,
+  "table_warning_count": 16,
+  "missing_files": [],
+  "failed_files": [],
+  "errors": [],
+  "empty_pages": [],
+  "short_pages": [],
+  "table_warnings": [
+    {
+      "source": "sample_2.pdf",
+      "page": 4,
+      "warning": "Possible table layout detected (30/99 short numeric/currency lines (possible flattened table)). Verify column/row alignment manually against the original PDF."
+    },
+    {
+      "source": "sample_2.pdf",
+      "page": 6,
+      "warning": "Possible table layout detected (28/91 short numeric/currency lines (possible flattened table)). Verify column/row alignment manually against the original PDF."
+    },
+    {
+      "source": "sample_2.pdf",
+      "page": 7,
+      "warning": "Possible table layout detected (30/99 short numeric/currency lines (possible flattened table)). Verify column/row alignment manually against the original PDF."
+    },
+    {
+      "source": "sample_2.pdf",
+      "page": 8,
+      "warning": "Possible table layout detected (38/100 short numeric/currency lines (possible flattened table)). Verify column/row alignment manually against the original PDF."
+    },
+    {
+      "source": "sample_3.pdf",
+      "page": 9,
+      "warning": "Possible table layout detected (38/114 short numeric/currency lines (possible flattened table)). Verify column/row alignment manually against the original PDF."
+    },
+    {
+      "source": "sample_4.pdf",
+      "page": 3,
+      "warning": "Possible table layout detected (39/95 short numeric/currency lines (possible flattened table)). Verify column/row alignment manually against the original PDF."
+    },
+    {
+      "source": "sample_4.pdf",
+      "page": 4,
+      "warning": "Possible table layout detected (39/100 short numeric/currency lines (possible flattened table)). Verify column/row alignment manually against the original PDF."
+    },
+    {
+      "source": "sample_4.pdf",
+      "page": 5,
+      "warning": "Possible table layout detected (26/80 short numeric/currency lines (possible flattened table)). Verify column/row alignment manually against the original PDF."
+    },
+    {
+      "source": "sample_4.pdf",
+      "page": 6,
+      "warning": "Possible table layout detected (39/99 short numeric/currency lines (possible flattened table)). Verify column/row alignment manually against the original PDF."
+    },
+    {
+      "source": "sample_4.pdf",
+      "page": 7,
+      "warning": "Possible table layout detected (35/96 short numeric/currency lines (possible flattened table)). Verify column/row alignment manually against the original PDF."
+    },
+    {
+      "source": "sample_4.pdf",
+      "page": 8,
+      "warning": "Possible table layout detected (37/100 short numeric/currency lines (possible flattened table)). Verify column/row alignment manually against the original PDF."
+    },
+    {
+      "source": "sample_5.pdf",
+      "page": 4,
+      "warning": "Possible table layout detected (28/81 short numeric/currency lines (possible flattened table)). Verify column/row alignment manually against the original PDF."
+    },
+    {
+      "source": "sample_5.pdf",
+      "page": 5,
+      "warning": "Possible table layout detected (42/100 short numeric/currency lines (possible flattened table)). Verify column/row alignment manually against the original PDF."
+    },
+    {
+      "source": "sample_5.pdf",
+      "page": 6,
+      "warning": "Possible table layout detected (28/81 short numeric/currency lines (possible flattened table)). Verify column/row alignment manually against the original PDF."
+    },
+    {
+      "source": "sample_5.pdf",
+      "page": 7,
+      "warning": "Possible table layout detected (42/99 short numeric/currency lines (possible flattened table)). Verify column/row alignment manually against the original PDF."
+    },
+    {
+      "source": "sample_5.pdf",
+      "page": 8,
+      "warning": "Possible table layout detected (28/81 short numeric/currency lines (possible flattened table)). Verify column/row alignment manually against the original PDF."
+    }
+  ],
+  "per_document_stats": {
+    "sample_1.pdf": {
+      "category": "fixed_deposits_wealth",
+      "page_count": 25,
+      "pages_with_text": 25,
+      "empty_page_count": 0,
+      "short_page_count": 0,
+      "total_chars": 81721
+    },
+    "sample_2.pdf": {
+      "category": "payments_upi_refunds",
+      "page_count": 25,
+      "pages_with_text": 25,
+      "empty_page_count": 0,
+      "short_page_count": 0,
+      "total_chars": 80660
+    },
+    "sample_3.pdf": {
+      "category": "credit_cards",
+      "page_count": 26,
+      "pages_with_text": 26,
+      "empty_page_count": 0,
+      "short_page_count": 0,
+      "total_chars": 93962
+    },
+    "sample_4.pdf": {
+      "category": "savings_banking_operations",
+      "page_count": 25,
+      "pages_with_text": 25,
+      "empty_page_count": 0,
+      "short_page_count": 0,
+      "total_chars": 81248
+    },
+    "sample_5.pdf": {
+      "category": "personal_loans",
+      "page_count": 26,
+      "pages_with_text": 26,
+      "empty_page_count": 0,
+      "short_page_count": 0,
+      "total_chars": 85434
+    },
+    "sample_6.pdf": {
+      "category": "kyc_compliance_security",
+      "page_count": 25,
+      "pages_with_text": 25,
+      "empty_page_count": 0,
+      "short_page_count": 0,
+      "total_chars": 82713
+    }
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "evaluated_at_utc": "2026-12-27T11:32:58.688321+00:00",
+  "total_evaluation_questions": 8,
+  "processed_questions": 8,
+  "failed_questions": 0,
+  "questions_with_relevant_results": 6,
+  "questions_with_no_relevant_results": 2,
+  "expected_source_match_rate": 1.0,
+  "precision_at_k": 0.0667,
+  "recall_at_k": 0.3333,
+  "mrr": 0.2083,
+  "no_result_accuracy": 1.0,
+  "metrics_note": "Precision@K, Recall@K, and MRR are computed only over cases with explicit expected_chunk_ids ground-truth labels.",
+  "configured_top_k": 5,
+  "relevance_max_distance": 0.7,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "collection_name": "finbase_knowledge_base",
+  "errors": [],
+  "warnings": [],
+  "case_results": [
+    {
+      "id": "eval_fd_tds",
+      "query": "What is the TDS threshold and Form 15G/15H exemption for fixed deposits?",
+      "status": "ok",
+      "total_results": 5,
+      "top_sources": [
+        "sample_1.pdf",
+        "sample_1.pdf",
+        "sample_1.pdf",
+        "sample_1.pdf",
+        "sample_1.pdf"
+      ],
+      "top_distances": [
+        0.29604,
+        0.300072,
+        0.300968,
+        0.301122,
+        0.320511
+      ],
+      "expected_source_matched": true,
+      "chunk_label_hit": true
+    },
+    {
+      "id": "eval_upi_dispute",
+      "query": "How do I dispute an unauthorized or double merchant debit on UPI and what is the timeline?",
+      "status": "ok",
+      "total_results": 5,
+      "top_sources": [
+        "sample_2.pdf",
+        "sample_2.pdf",
+        "sample_2.pdf",
+        "sample_2.pdf",
+        "sample_2.pdf"
+      ],
+      "top_distances": [
+        0.382833,
+        0.395683,
+        0.396975,
+        0.399171,
+        0.404697
+      ],
+      "expected_source_matched": true,
+      "chunk_label_hit": false
+    },
+    {
+      "id": "eval_cc_metal",
+      "query": "What is the joining fee, annual fee waiver, and forex markup for the FinBase Metal Credit Card?",
+      "status": "ok",
+      "total_results": 5,
+      "top_sources": [
+        "sample_3.pdf",
+        "sample_3.pdf",
+        "sample_3.pdf",
+        "sample_3.pdf",
+        "sample_3.pdf"
+      ],
+      "top_distances": [
+        0.302023,
+        0.302429,
+        0.304812,
+        0.310216,
+        0.316759
+      ],
+      "expected_source_matched": true,
+      "chunk_label_hit": false
+    },
+    {
+      "id": "eval_savings_atm",
+      "query": "What are the free ATM cash withdrawal limits and NEFT, RTGS, and IMPS transfer fees?",
+      "status": "ok",
+      "total_results": 5,
+      "top_sources": [
+        "sample_4.pdf",
+        "sample_4.pdf",
+        "sample_4.pdf",
+        "sample_4.pdf",
+        "sample_4.pdf"
+      ],
+      "top_distances": [
+        0.21876,
+        0.23707,
+        0.23779,
+        0.242304,
+        0.248682
+      ],
+      "expected_source_matched": true,
+      "chunk_label_hit": false
+    },
+    {
+      "id": "eval_loans_self_employed",
+      "query": "What are the eligibility requirements and income documents for self-employed personal loan applicants?",
+      "status": "ok",
+      "total_results": 5,
+      "top_sources": [
+        "sample_5.pdf",
+        "sample_5.pdf",
+        "sample_5.pdf",
+        "sample_5.pdf",
+        "sample_5.pdf"
+      ],
+      "top_distances": [
+        0.38609,
+        0.396813,
+        0.401525,
+        0.411313,
+        0.413299
+      ],
+      "expected_source_matched": true,
+      "chunk_label_hit": false
+    },
+    {
+      "id": "eval_kyc_dormancy",
+      "query": "When does an account become inactive or dormant and how is it reactivated?",
+      "status": "ok",
+      "total_results": 5,
+      "top_sources": [
+        "sample_6.pdf",
+        "sample_6.pdf",
+        "sample_6.pdf",
+        "sample_6.pdf",
+        "sample_6.pdf"
+      ],
+      "top_distances": [
+        0.369214,
+        0.374221,
+        0.377659,
+        0.396493,
+        0.412912
+      ],
+      "expected_source_matched": true,
+      "chunk_label_hit": true
+    },
+    {
+      "id": "eval_oos_weather",
+      "query": "What is the weather forecast for Mumbai tomorrow?",
+      "status": "below_threshold",
+      "total_results": 0,
+      "top_sources": [],
+      "top_distances": [],
+      "no_result_handling_correct": true
+    },
+    {
+      "id": "eval_oos_recipe",
+      "query": "How do I bake a chocolate birthday cake at home?",
+      "status": "below_threshold",
+      "total_results": 0,
+      "top_sources": [],
+      "top_distances": [],
+      "no_result_handling_correct": true
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "total_input_pages": 152,
+  "total_chunks": 845,
+  "source_documents_processed": 6,
+  "chunks_per_document": {
+    "sample_1.pdf": 139,
+    "sample_2.pdf": 133,
+    "sample_3.pdf": 151,
+    "sample_4.pdf": 136,
+    "sample_5.pdf": 143,
+    "sample_6.pdf": 143
+  },
+  "chunks_per_category": {
+    "fixed_deposits_wealth": 139,
+    "payments_upi_refunds": 133,
+    "credit_cards": 151,
+    "savings_banking_operations": 136,
+    "personal_loans": 143,
+    "kyc_compliance_security": 143
+  },
+  "average_chunk_length": 664.27,
+  "min_chunk_length": 65,
+  "max_chunk_length": 800,
+  "configuration": {
+    "chunk_size": 700,
+    "chunk_overlap": 100,
+    "min_chunk_size": 120,
+    "max_chunk_size": 900
+  },
+  "empty_input_pages": 0,
+  "unusually_small_chunks": 6,
+  "chunks_exceeding_max_size": 0,
+  "warning_count": 6,
+  "error_count": 0,
+  "warnings": [
+    {
+      "source": "sample_1.pdf",
+      "page": 9,
+      "chunk_id": "sample_1_c0045_8c0a6569301e",
+      "warning": "Chunk length (112) is below min_chunk_size (120)."
+    },
+    {
+      "source": "sample_1.pdf",
+      "page": 14,
+      "chunk_id": "sample_1_c0075_5998296f0002",
+      "warning": "Chunk length (112) is below min_chunk_size (120)."
+    },
+    {
+      "source": "sample_1.pdf",
+      "page": 19,
+      "chunk_id": "sample_1_c0105_b7d3b9ec9685",
+      "warning": "Chunk length (112) is below min_chunk_size (120)."
+    },
+    {
+      "source": "sample_1.pdf",
+      "page": 24,
+      "chunk_id": "sample_1_c0135_891ec93c7659",
+      "warning": "Chunk length (112) is below min_chunk_size (120)."
+    },
+    {
+      "source": "sample_3.pdf",
+      "page": 3,
+      "chunk_id": "sample_3_c0015_f06237381825",
+      "warning": "Chunk length (118) is below min_chunk_size (120)."
+    },
+    {
+      "source": "sample_5.pdf",
+      "page": 1,
+      "chunk_id": "sample_5_c0003_f838d0f2c079",
+      "warning": "Chunk length (65) is below min_chunk_size (120)."
+    }
+  ],
+  "errors": []
+}

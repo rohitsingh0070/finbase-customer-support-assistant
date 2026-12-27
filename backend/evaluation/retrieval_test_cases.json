@@ -1,0 +1,62 @@
+[
+  {
+    "id": "eval_fd_tds",
+    "category": "fixed_deposits_wealth",
+    "query": "What is the TDS threshold and Form 15G/15H exemption for fixed deposits?",
+    "expected_source": "sample_1.pdf",
+    "expected_page": 2,
+    "expected_chunk_ids": ["sample_1_c0005_95f2cca8b573"]
+  },
+  {
+    "id": "eval_upi_dispute",
+    "category": "payments_upi_refunds",
+    "query": "How do I dispute an unauthorized or double merchant debit on UPI and what is the timeline?",
+    "expected_source": "sample_2.pdf",
+    "expected_page": 2,
+    "expected_chunk_ids": ["sample_2_c0005_f93d393bb772"]
+  },
+  {
+    "id": "eval_cc_metal",
+    "category": "credit_cards",
+    "query": "What is the joining fee, annual fee waiver, and forex markup for the FinBase Metal Credit Card?",
+    "expected_source": "sample_3.pdf",
+    "expected_page": 2,
+    "expected_chunk_ids": ["sample_3_c0005_a951717ee394"]
+  },
+  {
+    "id": "eval_savings_atm",
+    "category": "savings_banking_operations",
+    "query": "What are the free ATM cash withdrawal limits and NEFT, RTGS, and IMPS transfer fees?",
+    "expected_source": "sample_4.pdf",
+    "expected_page": 2,
+    "expected_chunk_ids": ["sample_4_c0005_0e45bbe55392"]
+  },
+  {
+    "id": "eval_loans_self_employed",
+    "category": "personal_loans",
+    "query": "What are the eligibility requirements and income documents for self-employed personal loan applicants?",
+    "expected_source": "sample_5.pdf",
+    "expected_page": 2,
+    "expected_chunk_ids": ["sample_5_c0005_afb40d1da025"]
+  },
+  {
+    "id": "eval_kyc_dormancy",
+    "category": "kyc_compliance_security",
+    "query": "When does an account become inactive or dormant and how is it reactivated?",
+    "expected_source": "sample_6.pdf",
+    "expected_page": 2,
+    "expected_chunk_ids": ["sample_6_c0005_8551503290bd"]
+  },
+  {
+    "id": "eval_oos_weather",
+    "category": null,
+    "query": "What is the weather forecast for Mumbai tomorrow?",
+    "expect_no_results": true
+  },
+  {
+    "id": "eval_oos_recipe",
+    "category": null,
+    "query": "How do I bake a chocolate birthday cake at home?",
+    "expect_no_results": true
+  }
+]

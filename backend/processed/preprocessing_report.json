@@ -1,0 +1,153 @@
+{
+  "input_record_count": 152,
+  "processed_record_count": 152,
+  "empty_page_count": 0,
+  "suspicious_page_count": 16,
+  "records_with_warnings_count": 16,
+  "financial_mismatch_count": 0,
+  "error_count": 0,
+  "transformations_performed": [
+    "unicode_nfc_normalization (preserves ₹, currency, and math symbols)",
+    "non_breaking_space_and_line_ending_normalization",
+    "zero_width_and_control_character_removal",
+    "standalone_decorative_divider_line_removal",
+    "horizontal_and_excess_blank_line_whitespace_cleaning",
+    "document_structure_preservation (headings, bullets, numbered clauses, FAQs)",
+    "financial_token_preservation_verification (warn on drift)"
+  ],
+  "per_document_stats": {
+    "sample_1.pdf": {
+      "category": "fixed_deposits_wealth",
+      "page_count": 25,
+      "empty_page_count": 0,
+      "warning_page_count": 0,
+      "original_total_chars": 81721,
+      "cleaned_total_chars": 81696
+    },
+    "sample_2.pdf": {
+      "category": "payments_upi_refunds",
+      "page_count": 25,
+      "empty_page_count": 0,
+      "warning_page_count": 4,
+      "original_total_chars": 80660,
+      "cleaned_total_chars": 80635
+    },
+    "sample_3.pdf": {
+      "category": "credit_cards",
+      "page_count": 26,
+      "empty_page_count": 0,
+      "warning_page_count": 1,
+      "original_total_chars": 93962,
+      "cleaned_total_chars": 93936
+    },
+    "sample_4.pdf": {
+      "category": "savings_banking_operations",
+      "page_count": 25,
+      "empty_page_count": 0,
+      "warning_page_count": 6,
+      "original_total_chars": 81248,
+      "cleaned_total_chars": 81223
+    },
+    "sample_5.pdf": {
+      "category": "personal_loans",
+      "page_count": 26,
+      "empty_page_count": 0,
+      "warning_page_count": 5,
+      "original_total_chars": 85434,
+      "cleaned_total_chars": 85408
+    },
+    "sample_6.pdf": {
+      "category": "kyc_compliance_security",
+      "page_count": 25,
+      "empty_page_count": 0,
+      "warning_page_count": 0,
+      "original_total_chars": 82713,
+      "cleaned_total_chars": 82688
+    }
+  },
+  "empty_pages": [],
+  "warnings": [
+    {
+      "source": "sample_2.pdf",
+      "page": 4,
+      "warning": "Possible table formatting detected; verify row/column alignment manually."
+    },
+    {
+      "source": "sample_2.pdf",
+      "page": 6,
+      "warning": "Possible table formatting detected; verify row/column alignment manually."
+    },
+    {
+      "source": "sample_2.pdf",
+      "page": 7,
+      "warning": "Possible table formatting detected; verify row/column alignment manually."
+    },
+    {
+      "source": "sample_2.pdf",
+      "page": 8,
+      "warning": "Possible table formatting detected; verify row/column alignment manually."
+    },
+    {
+      "source": "sample_3.pdf",
+      "page": 9,
+      "warning": "Possible table formatting detected; verify row/column alignment manually."
+    },
+    {
+      "source": "sample_4.pdf",
+      "page": 3,
+      "warning": "Possible table formatting detected; verify row/column alignment manually."
+    },
+    {
+      "source": "sample_4.pdf",
+      "page": 4,
+      "warning": "Possible table formatting detected; verify row/column alignment manually."
+    },
+    {
+      "source": "sample_4.pdf",
+      "page": 5,
+      "warning": "Possible table formatting detected; verify row/column alignment manually."
+    },
+    {
+      "source": "sample_4.pdf",
+      "page": 6,
+      "warning": "Possible table formatting detected; verify row/column alignment manually."
+    },
+    {
+      "source": "sample_4.pdf",
+      "page": 7,
+      "warning": "Possible table formatting detected; verify row/column alignment manually."
+    },
+    {
+      "source": "sample_4.pdf",
+      "page": 8,
+      "warning": "Possible table formatting detected; verify row/column alignment manually."
+    },
+    {
+      "source": "sample_5.pdf",
+      "page": 4,
+      "warning": "Possible table formatting detected; verify row/column alignment manually."
+    },
+    {
+      "source": "sample_5.pdf",
+      "page": 5,
+      "warning": "Possible table formatting detected; verify row/column alignment manually."
+    },
+    {
+      "source": "sample_5.pdf",
+      "page": 6,
+      "warning": "Possible table formatting detected; verify row/column alignment manually."
+    },
+    {
+      "source": "sample_5.pdf",
+      "page": 7,
+      "warning": "Possible table formatting detected; verify row/column alignment manually."
+    },
+    {
+      "source": "sample_5.pdf",
+      "page": 8,
+      "warning": "Possible table formatting detected; verify row/column alignment manually."
+    }
+  ],
+  "errors": [],
+  "note": "Preprocessing completion confirms structural processing only; flagged table pages should still be visually verified against source PDFs."
+}

@@ -1,0 +1,24 @@
+{
+  "total_input_chunks": 845,
+  "successfully_embedded_chunks": 845,
+  "failed_chunk_count": 0,
+  "source_documents_count": 6,
+  "embeddings_per_document": {
+    "sample_1.pdf": 139,
+    "sample_2.pdf": 133,
+    "sample_3.pdf": 151,
+    "sample_4.pdf": 136,
+    "sample_5.pdf": 143,
+    "sample_6.pdf": 143
+  },
+  "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_dimension": 384,
+  "batch_size": 32,
+  "device": "cpu",
+  "normalize_embeddings": true,
+  "avg_embedding_time_seconds": 0.040562,
+  "total_processing_time_seconds": 34.2752,
+  "invalid_or_non_finite_vectors": 0,
+  "missing_metadata_warnings": [],
+  "errors_and_skipped": []
+}
