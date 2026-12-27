@@ -8,7 +8,7 @@ import re
 from pathlib import Path
 from typing import Any
 
-import fitz  # PyMuPDF
+import pymupdf  # PyMuPDF
 
 logger = logging.getLogger(__name__)
 
@@ -81,7 +81,7 @@ def extract_text_from_pdf(
         raise FileNotFoundError(f"PDF file not found: {path}")
 
     try:
-        doc = fitz.open(str(path))
+        doc = pymupdf.open(str(path))
     except Exception as exc:
         raise ValueError(f"Unable to open PDF '{path.name}': {exc}") from exc
 

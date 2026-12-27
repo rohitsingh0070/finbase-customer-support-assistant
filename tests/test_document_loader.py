@@ -6,7 +6,7 @@ import json
 import sys
 from pathlib import Path
 
-import fitz
+import pymupdf
 import pytest
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
@@ -23,7 +23,7 @@ from backend.app.services.document_loader import (  # noqa: E402
 
 def _create_pdf(path: Path, pages: list[str], password: str | None = None) -> Path:
     """Create a small temporary PDF for unit tests (never project knowledge-base data)."""
-    doc = fitz.open()
+    doc = pymupdf.open()
     for content in pages:
         page = doc.new_page()
         if content:
@@ -31,7 +31,7 @@ def _create_pdf(path: Path, pages: list[str], password: str | None = None) -> Pa
     save_kwargs = {}
     if password:
         save_kwargs = {
-            "encryption": fitz.PDF_ENCRYPT_AES_256,
+            "encryption": pymupdf.PDF_ENCRYPT_AES_256,
             "user_pw": password,
             "owner_pw": password,
         }
